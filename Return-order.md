@@ -1,5 +1,5 @@
 # Create return order in x++
-## create return order header
+## Create header
 	SalesTable createReturnOrderHeader( CustAccount          _custAcct,
 	                                    ReturnReasonCodeId   _returnReasonCodeId,
 	                                    SalesId              _salesId = '',
@@ -64,12 +64,12 @@
 	    return ROSalesTable;
 	}
 
-##create return order line
-	SalesLine createReturnOrderLine(ItemId    _itemId,
+## Create line
+	
+	SalesLine createReturnOrderLine(	ItemId  _itemId,
 	                                    Qty     _qty,
 	                                    SalesId _ROSalesId,
 	                                    SalesId _salesId = '')
-
 	{
 	    CustInvoiceTrans    custInvoiceTrans;
 	    SalesLine           salesLine;
